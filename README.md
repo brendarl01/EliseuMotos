@@ -1,8 +1,5 @@
 # EliseuMotos
 Site catálogo da Eliseu Motos (São Joaquim – SC): motos em destaque, filtros de busca e consulta de valores pelo WhatsApp. HTML, CSS e JavaScript.
-# Eliseu Motos
-
-Site catálogo da loja Eliseu Motos, de São Joaquim – SC.
 
 ## Funcionalidades
 - Carrossel de motos em destaque
