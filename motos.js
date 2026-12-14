@@ -78,7 +78,7 @@ const MOTOS = [
     categoria: "Street",
     destaque: true,
     demo: false,
-    fotos: ["fotos/start27.jpeg", "fotos/start2027.jpeg", "fotos/start20271.jpeg", "fotos/start20272.png"],
+    fotos: ["fotos/start20272.png", "fotos/start2027.jpeg", "fotos/start20271.jpeg", "fotos/start20272.png"],
     descricao: "Honda CG Start 160 2027, zero quilômetro. Uma moto prática, econômica e confiável, perfeita para acompanhar sua rotina.",
     extras: []
   },
@@ -133,6 +133,6 @@ const FAQ = [
   ["Vocês trabalham com financiamento?","Sim. Ajudamos você do início ao fim, da simulação à liberação."],
   ["Como funciona a simulação de financiamento?","Você informa a moto e a entrada que pretende dar, e nós calculamos as opções de parcelas. Não tem custo."],
   ["Posso visitar a loja para conhecer as motos?","Pode. Veja o endereço e os horários na seção “Onde estamos”."],
-  ["Vocês compram motocicletas?","Sim. Chame no WhatsApp com modelo, ano e quilometragem."],
+  ["Vocês compram motocicletas?","Sim. Chame no WhatsApp com modelo, foto, video, ano e quilometragem."],
   ["Como faço para entrar em contato?","Pelo botão de WhatsApp do site, que fica sempre visível, ou visitando a loja."]
 ];
